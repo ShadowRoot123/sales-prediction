@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (Generated)
+retail_sales.csv
+sample_data.csv
+model_metrics.json
+
+# Models (Large binary files)
+*.pkl
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
